@@ -99,29 +99,8 @@ h1, h2, h3, .titulo {
   gap: 48px;
   align-items: center;
 }
-.logo-grande {
-  position: relative;
-  font-family: "Bebas Neue", sans-serif;
-  font-size: clamp(84px, 13vw, 176px);
-  line-height: .86;
-  margin: 0;
-}
-.logo-grande .linha { display: block; position: relative; z-index: 1; }
-.logo-grande .ecomercial {
-  position: absolute;
-  left: 4%;
-  top: 20%;
-  height: 68%;
-  width: auto;
-  z-index: 2;
-  pointer-events: none;
-}
-.capa .pre {
-  font-family: "Bebas Neue", sans-serif;
-  color: var(--vermelho);
-  font-size: 30px;
-  margin: 0 0 6px;
-}
+.logo-grande { margin: 0; position: relative; z-index: 1; }
+.logo-grande img { width: 100%; max-width: 620px; }
 .capa-texto {
   border-left: 2px solid var(--vermelho);
   padding-left: 28px;
