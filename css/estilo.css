@@ -1,0 +1,355 @@
+/* Direito & Violência: identidade visual
+   Preto #111111 · Creme #F3F0E9 · Vermelho #9E2525 · Cinza #686B6B
+   Títulos: Bebas Neue · Texto: IBM Plex Sans */
+
+:root {
+  --preto: #111111;
+  --creme: #F3F0E9;
+  --vermelho: #9E2525;
+  --cinza: #686B6B;
+  --linha: rgba(17, 17, 17, .14);
+  --largura: 1120px;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--creme);
+  color: var(--preto);
+  font-family: "IBM Plex Sans", system-ui, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+img { max-width: 100%; display: block; }
+
+a { color: inherit; }
+
+.conteiner {
+  width: min(var(--largura), 100% - 40px);
+  margin-inline: auto;
+}
+
+h1, h2, h3, .titulo {
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-weight: 400;
+  letter-spacing: .01em;
+  line-height: .95;
+  margin: 0;
+}
+
+.rotulo {
+  font-family: "IBM Plex Sans", sans-serif;
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--vermelho);
+  margin: 0 0 10px;
+}
+
+/* ---------- Cabeçalho ---------- */
+.cabecalho {
+  border-bottom: 1px solid var(--linha);
+  position: sticky;
+  top: 0;
+  background: rgba(243, 240, 233, .94);
+  backdrop-filter: blur(6px);
+  z-index: 10;
+}
+.cabecalho .conteiner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  height: 64px;
+}
+.marca {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 28px;
+  text-decoration: none;
+  letter-spacing: .02em;
+  white-space: nowrap;
+}
+.marca span { color: var(--vermelho); }
+.menu { display: flex; gap: 26px; }
+.menu a {
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 15px;
+  padding: 4px 0;
+  border-bottom: 2px solid transparent;
+}
+.menu a:hover, .menu a[aria-current="page"] { border-color: var(--vermelho); }
+
+/* ---------- Capa da página inicial ---------- */
+.capa {
+  position: relative;
+  overflow: hidden;
+  padding: 72px 0 64px;
+  border-bottom: 1px solid var(--linha);
+}
+.capa .conteiner {
+  display: grid;
+  grid-template-columns: 1.15fr .85fr;
+  gap: 48px;
+  align-items: center;
+}
+.logo-grande {
+  position: relative;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: clamp(84px, 13vw, 176px);
+  line-height: .86;
+  margin: 0;
+}
+.logo-grande .linha { display: block; position: relative; z-index: 1; }
+.logo-grande .ecomercial {
+  position: absolute;
+  left: 4%;
+  top: 20%;
+  height: 68%;
+  width: auto;
+  z-index: 2;
+  pointer-events: none;
+}
+.capa .pre {
+  font-family: "Bebas Neue", sans-serif;
+  color: var(--vermelho);
+  font-size: 30px;
+  margin: 0 0 6px;
+}
+.capa-texto {
+  border-left: 2px solid var(--vermelho);
+  padding-left: 28px;
+}
+.capa-texto .lema {
+  font-size: 21px;
+  line-height: 1.45;
+  margin: 0 0 26px;
+}
+.faixa {
+  position: absolute;
+  right: -40px;
+  bottom: -30px;
+  width: 520px;
+  opacity: .1;
+  pointer-events: none;
+}
+
+/* ---------- Botões ---------- */
+.botoes { display: flex; flex-wrap: wrap; gap: 10px; }
+.botao {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 18px;
+  border: 1.5px solid var(--preto);
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+  transition: background .15s, color .15s;
+}
+.botao svg { width: 18px; height: 18px; fill: currentColor; }
+.botao:hover { background: var(--preto); color: var(--creme); }
+.botao.cheio { background: var(--vermelho); border-color: var(--vermelho); color: #fff; }
+.botao.cheio:hover { background: var(--preto); border-color: var(--preto); }
+
+/* ---------- Seções ---------- */
+.secao { padding: 72px 0; }
+.secao + .secao { border-top: 1px solid var(--linha); }
+.secao h2 { font-size: clamp(44px, 6vw, 68px); margin-bottom: 28px; }
+.cabeca-secao {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+.cabeca-secao h2 { margin: 0; }
+.link-seta { font-weight: 600; text-decoration: none; color: var(--vermelho); }
+.link-seta:hover { text-decoration: underline; }
+
+/* Episódio em destaque */
+.destaque {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 40px;
+  align-items: start;
+}
+.destaque img { border: 1px solid var(--linha); }
+.destaque h3 { font-size: 46px; margin: 0 0 14px; }
+.meta { color: var(--cinza); font-size: 14px; margin: 0 0 14px; }
+.player { margin: 22px 0; border-radius: 12px; overflow: hidden; }
+.player iframe { display: block; width: 100%; border: 0; }
+
+/* Grade de episódios */
+.grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 28px;
+}
+.cartao {
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.cartao img {
+  border: 1px solid var(--linha);
+  transition: transform .2s;
+}
+.cartao:hover img { transform: translateY(-4px); }
+.cartao .num {
+  font-family: "Bebas Neue", sans-serif;
+  color: var(--vermelho);
+  font-size: 22px;
+  line-height: 1;
+}
+.cartao h3 { font-size: 28px; }
+.cartao p { margin: 0; color: var(--cinza); font-size: 14px; }
+
+/* Sobre resumido */
+.sobre-curto {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+.sobre-curto p { font-size: 19px; margin: 0 0 18px; }
+
+/* ---------- Página de episódio ---------- */
+.ep-topo {
+  padding: 56px 0;
+  border-bottom: 1px solid var(--linha);
+}
+.ep-topo .conteiner {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 48px;
+  align-items: center;
+}
+.ep-topo h1 { font-size: clamp(48px, 6.5vw, 84px); margin-bottom: 18px; }
+.ep-corpo {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 56px;
+  padding: 56px 0 80px;
+}
+.ep-corpo h2 { font-size: 40px; margin: 0 0 16px; }
+.ep-corpo section + section { margin-top: 44px; }
+.leituras { list-style: none; padding: 0; margin: 0; }
+.leituras li {
+  padding: 14px 0 14px 22px;
+  border-top: 1px solid var(--linha);
+  position: relative;
+}
+.leituras li::before {
+  content: "";
+  position: absolute;
+  left: 0; top: 24px;
+  width: 8px; height: 8px;
+  background: var(--vermelho);
+}
+.leituras .nota { display: block; color: var(--cinza); font-size: 14px; }
+.lateral h3 { font-size: 26px; margin: 0 0 12px; }
+.pessoas { list-style: none; padding: 0; margin: 0 0 32px; }
+.pessoas li { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+.navegacao-ep {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  border-top: 1px solid var(--linha);
+  padding: 28px 0 0;
+  margin-top: 44px;
+}
+.navegacao-ep a { text-decoration: none; font-weight: 600; }
+.navegacao-ep a:hover { color: var(--vermelho); }
+
+/* ---------- Equipe ---------- */
+.equipe {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+.membro img, .membro .sem-foto {
+  aspect-ratio: 1;
+  width: 100%;
+  object-fit: cover;
+  filter: grayscale(1) contrast(1.05);
+  margin-bottom: 16px;
+}
+.membro .sem-foto {
+  display: grid;
+  place-items: center;
+  background: var(--preto);
+  color: var(--creme);
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 96px;
+  filter: none;
+}
+.membro h3 { font-size: 34px; }
+.membro p { margin: 6px 0 0; }
+.membro a { color: var(--vermelho); font-weight: 600; text-decoration: none; }
+.avatar {
+  width: 44px; height: 44px; border-radius: 50%;
+  object-fit: cover; filter: grayscale(1);
+  flex: none;
+}
+.avatar.sem-foto {
+  display: grid; place-items: center;
+  background: var(--preto); color: var(--creme);
+  font-family: "Bebas Neue", sans-serif; font-size: 20px;
+}
+
+.texto-longo { max-width: 720px; }
+.texto-longo p { font-size: 19px; margin: 0 0 20px; }
+
+.pagina-topo { padding: 64px 0 8px; }
+.pagina-topo h1 { font-size: clamp(64px, 10vw, 120px); }
+
+/* ---------- Rodapé ---------- */
+.rodape {
+  background: var(--preto);
+  color: var(--creme);
+  padding: 48px 0;
+  margin-top: 0;
+}
+.rodape .conteiner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.rodape .marca { font-size: 34px; }
+.rodape .marca span { color: #c43a3a; }
+.rodape .botao { border-color: var(--creme); color: var(--creme); }
+.rodape .botao:hover { background: var(--creme); color: var(--preto); }
+.rodape small { display: block; color: #a9abab; margin-top: 4px; }
+
+/* ---------- Celular ---------- */
+@media (max-width: 860px) {
+  body { font-size: 16px; }
+  .capa { padding: 44px 0; }
+  .capa .conteiner,
+  .destaque,
+  .sobre-curto,
+  .ep-topo .conteiner,
+  .ep-corpo { grid-template-columns: 1fr; gap: 32px; }
+  .capa-texto { padding-left: 20px; }
+  .destaque img, .ep-topo img { max-width: 320px; }
+  .equipe { grid-template-columns: 1fr; max-width: 420px; }
+  .faixa { width: 340px; }
+}
+@media (max-width: 560px) {
+  .menu { gap: 16px; }
+  .menu a { font-size: 14px; }
+  .marca { font-size: 22px; }
+  .secao { padding: 52px 0; }
+}

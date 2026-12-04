@@ -1,0 +1,96 @@
+COMO PUBLICAR E ATUALIZAR O SITE DO DIREITO & VIOLÊNCIA
+=========================================================
+
+Tudo é feito pelo navegador, em github.com. Não precisa instalar nada.
+
+
+PUBLICAR PELA PRIMEIRA VEZ (uma vez só, uns 10 minutos)
+-------------------------------------------------------
+
+1. CRIE UMA ORGANIZAÇÃO PARA O PODCAST (já feito)
+   Com a sua conta (@pedrinrl): clique na sua foto no canto superior
+   direito > Your organizations > New organization > plano Free >
+   nome "direitoeviolencia".
+
+2. CRIE O REPOSITÓRIO (a "pasta" do site) DENTRO DA ORGANIZAÇÃO
+   - Na página da organização, clique em "New repository".
+   - Confira que o dono (Owner) é "direitoeviolencia", e não "pedrinrl".
+   - Em "Repository name", escreva exatamente:
+         direitoeviolencia.github.io
+   - Deixe marcado "Public" e clique em "Create repository".
+
+3. ENVIE OS ARQUIVOS
+   - Na página do repositório, procure a caixa azul "Quick setup".
+     Logo abaixo do endereço https://github.com/..., há uma linha
+     pequena que diz:
+        "Get started by creating a new file or uploading an existing file."
+     Clique no link sublinhado "uploading an existing file".
+     (Se o repositório já tiver arquivos, o caminho é o botão
+     "Add file", acima da lista de arquivos, e depois "Upload files".)
+   - Abre uma página com a área "Drag files here to add them to your
+     repository".
+   - No Windows, abra a pasta D:\Podcast_Direito_Violencia\Site,
+     aperte Ctrl+A para selecionar tudo o que está dentro dela (as
+     pastas css, img e js e os arquivos .html) e ARRASTE para essa área
+     do navegador. Precisa ser arrastando: o botão "choose your files"
+     não envia pastas.
+     Este arquivo .txt pode ir junto ou não, tanto faz.
+   - Confira se a lista mostra arquivos como css/estilo.css e
+     img/capas/ep01.jpg.
+   - Espere o envio terminar e clique no botão verde "Commit changes",
+     no fim da página.
+
+4. LIGUE O SITE
+   - Vá em "Settings" e depois em "Pages", no menu da esquerda.
+   - Em "Branch", escolha "main" e "/ (root)" e clique em "Save".
+
+5. PRONTO
+   Em um ou dois minutos o site aparece em:
+         https://direitoeviolencia.github.io
+   Esse é o link para pôr na bio do Instagram.
+
+
+PUBLICAR UM EPISÓDIO NOVO
+-------------------------
+
+1. ENVIE A CAPA
+   - No repositório, abra a pasta img e depois capas.
+   - Clique em "Add file" > "Upload files".
+   - Envie a capa quadrada do episódio com um nome simples, como ep05.jpg,
+     e clique em "Commit changes".
+   - Para a página carregar rápido, use uma versão de até 800 x 800
+     pixels. Posso preparar isso para você.
+
+2. CADASTRE O EPISÓDIO
+   - Abra o arquivo js/episodios.js e clique no lápis (Edit).
+   - Copie um bloco inteiro de episódio, do { até o },
+   - Cole logo abaixo da linha:  const EPISODIOS = [
+     (ou seja, no topo da lista).
+   - Troque número, título, data, duração, capa, resumo e leituras.
+   - Em "spotify", cole o código do episódio. Ele fica no link de
+     compartilhar do Spotify, depois de /episode/
+     Exemplo: no link open.spotify.com/episode/5HPfquAvbF6p3hM55ktpnq
+     o código é 5HPfquAvbF6p3hM55ktpnq
+
+3. Clique em "Commit changes". Em um ou dois minutos o episódio novo
+   aparece na página inicial, na lista e com página própria.
+
+Se algo quebrar depois de uma edição, quase sempre é uma vírgula ou
+aspas faltando no bloco copiado. Compare com o bloco de cima.
+
+
+TROCAR FOTOS E TEXTOS DOS APRESENTADORES
+----------------------------------------
+
+As fotos ficam em img/equipe/. Os nomes, as frases curtas e os @ ficam
+no fim de js/episodios.js, na parte EQUIPE. Para a foto aparecer,
+escreva o caminho dela em "foto", por exemplo:
+      foto: "img/equipe/diogenes.jpg",
+
+
+ENDEREÇO PRÓPRIO (opcional)
+---------------------------
+
+Se um dia quiserem algo como direitoeviolencia.com.br, registra-se o
+domínio no Registro.br e liga-se a ele em Settings > Pages >
+Custom domain. O site continua gratuito; só o domínio é pago.

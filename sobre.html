@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sobre | Direito &amp; Violência</title>
+  <meta name="description" content="A proposta do podcast Direito & Violência e quem faz o programa.">
+  <link rel="icon" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body data-pagina="sobre">
+  <header class="cabecalho" id="cabecalho"></header>
+
+  <main>
+    <div class="conteiner pagina-topo">
+      <p class="rotulo">A proposta</p>
+      <h1>Sobre o podcast</h1>
+    </div>
+
+    <section class="secao" style="padding-top:32px">
+      <div class="conteiner texto-longo">
+        <p>O Direito &amp; Violência é um podcast de pesquisa, crítica e divulgação científica. Partimos do Direito em sentido amplo e tratamos a violência como conceito central, em diálogo com outras áreas do conhecimento.</p>
+        <p>Cada episódio parte de um caso ou de um debate atual para discutir questões controversas e trazer para a conversa o que a pesquisa tem a dizer sobre elas. Nas páginas dos episódios você encontra os textos e as pesquisas que citamos, para quem quiser ir além.</p>      </div>
+    </section>
+
+    <section class="secao">
+      <div class="conteiner">
+        <h2>Quem conversa</h2>
+        <div class="equipe" id="equipe"></div>
+      </div>
+    </section>
+
+    <section class="secao">
+      <div class="conteiner sobre-curto">
+        <h2>Ouça, assista e acompanhe</h2>
+        <div class="botoes" id="redes-sobre"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape" id="rodape"></footer>
+
+  <script src="js/episodios.js"></script>
+  <script src="js/site.js"></script>
+  <script>document.getElementById("redes-sobre").innerHTML = botoesRedes();</script>
+</body>
+</html>
