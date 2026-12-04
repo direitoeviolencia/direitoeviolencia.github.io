@@ -98,13 +98,13 @@ const EQUIPE = {
   diogenes: {
     nome: "Diógenes Ribeiro",
     instagram: "diogenesribeiro",
-    foto: "",
+    foto: "img/equipe/diogenes.jpg",
     bio: "Professor universitário e pesquisador."
   },
   jose: {
     nome: "José Linck",
     instagram: "joseantoniolinck",
-    foto: "",
+    foto: "img/equipe/jose.jpg",
     bio: "Professor universitário e pesquisador."
   },
   pedro: {
